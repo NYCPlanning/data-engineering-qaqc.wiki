@@ -1,0 +1,5 @@
+We use [letsencrypt](https://letsencrypt.org/) which is already installed on the edm-dokku2. 
+
+Refreshing the certificate is done via the dokku command line interface on that server. To access the server you can ssh in through the IP address listed on the droplet page, or click on the "console" option on that page. 
+
+Type `dokku letsencrypt` to see a list of options. You will want to auto-renew the `edm-data-engineering` app. 
